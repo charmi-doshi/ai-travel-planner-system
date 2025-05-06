@@ -20,6 +20,14 @@ researcher = Agent(
     llm=ollama_model
 ) 
 
+writer = Agent(
+    role= 'Tour Guide',
+    goal = f"Create travel itinerary in {destination} for {duration} days trip with focus on {interests} and with a {budget} budget."
+    backstory = f"You are an expereince tour guide who writes travel itineraries for people.",
+    verbose = True,
+    allow_delegation=False,
+    llm=ollama_model
+) 
 
 
 
