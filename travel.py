@@ -29,5 +29,27 @@ writer = Agent(
     llm=ollama_model
 ) 
 
+task1 = Task(
+    description=f"Investigate the latest places in {destination}",
+    expected_output="Full analysis of famous places in bullet points",
+    agent=researcher
+)
+
+task2 = Task(
+    description=f"Craft compelling itinerary for {destination} for a duration of {duration} days trip with focus on {interests} and with a {budget} budget.",
+    expected_output="Full Travel Itinerary of that {destination} keepign in view the latest places.",
+    agent=writer
+)
+
+crew = Crew(
+    agents = [researcher,writer],
+    tasks=[task1,task2],
+    verbose=2
+)
+
+result = crew.kickoff()
+print(result)
+
+
 
 
