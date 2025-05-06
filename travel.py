@@ -10,5 +10,16 @@ duration = 3
 interests = 'Food'
 budget = "medium"
 
+researcher = Agent(
+    role= 'Researcher',
+    goal = f"Research new place in {destination}."
+    backstory = f"You are helpful AI Research Assistant whose job is to searhc for new places in {destination}",
+    verbose = True,
+    allow_delegation=False,
+    tools=[search_tool],
+    llm=ollama_model
+) 
+
+
 
 
