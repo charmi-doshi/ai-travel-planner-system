@@ -13,25 +13,65 @@ st.set_page_config(page_title="🌍 AI Travel Planner", layout="wide")
 st.markdown(
     """
     <style>
+        body {
+            background-color: #e9f4fb;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
         .title {
             text-align: center;
-            font-size: 36px;
-            font-weight: bold;
-            color: #ff5733;
+            font-size: 40px;
+            font-weight: 700;
+            color: #2b7a78;
+            margin-top: 20px;
         }
+
         .subtitle {
             text-align: center;
-            font-size: 20px;
-            color: #555;
+            font-size: 22px;
+            color: #3a3a3a;
+            margin-bottom: 40px;
         }
-        .input-container {
-            text-align: center;
-            margin-top: 20px;
+
+        .stTextInput > div > input,
+        .stTextArea textarea,
+        .stSelectbox div,
+        .stSlider {
+            border: 2px solid #3fb3bf !important;
+            border-radius: 10px;
+            padding: 10px;
+            font-size: 16px;
+            background-color: #ffffff;
+        }
+
+        .stButton > button {
+            background-color: #3fb3bf;
+            color: white;
+            font-size: 18px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .stButton > button:hover {
+            background-color: #2b7a78;
+        }
+
+        .stSpinner {
+            color: #2b7a78 !important;
+        }
+
+        .stSubheader {
+            color: #17252a;
+            font-weight: 600;
         }
     </style>
     """,
     unsafe_allow_html=True,
 )
+
 
 # Title and Subtitle
 st.markdown('<h1 class="title">✈️ AI-Powered Travel Planner</h1>', unsafe_allow_html=True)
